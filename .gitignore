@@ -56,3 +56,5 @@ packages/nodes/tsconfig.tsbuildinfo
 standard the output.md
 packages/kafka/tsconfig.tsbuildinfo
 .agents/rules/
+brand/launch-film/
+DEMO VIDEO/
