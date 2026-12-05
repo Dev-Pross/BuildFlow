@@ -136,7 +136,9 @@ function LoginContent() {
 
           <div className="mt-6 pt-5 border-t border-border text-center">
             <p className="text-xs text-muted-foreground">
-              By continuing, you agree to BuildFlow's Terms of Service and Privacy Policy.
+              By continuing, you agree to BuildFlow's{" "}
+              <Link href="/terms" className="text-primary font-medium hover:underline">Terms of Service</Link> and{" "}
+              <Link href="/privacy" className="text-primary font-medium hover:underline">Privacy Policy</Link>.
             </p>
           </div>
         </div>
